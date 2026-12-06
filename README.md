@@ -13,8 +13,10 @@ the Ember's flares take the Lantern.
 
 ## How to play
 
-Open `game/index.html` in a desktop browser — no server, no network, no
-install. (Or run `node serve.ts` and open http://localhost:8080.)
+Open `game/index.html` in a desktop browser — no install, no network.
+Serve it with any static file server (the game is plain files + ES
+modules, so it needs http, not `file://`): run `node serve.ts` and open
+http://localhost:8080, or use any server of your choice.
 
 - **Click** empty space to plot a dashed route; the Lantern steers itself.
 - **Click a glowing site** to fly there and scan it (or press **E** when close).
